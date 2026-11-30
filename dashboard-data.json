@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:17:22.577835+00:00",
+  "generated_at": "2026-11-30T10:38:15.809547+00:00",
   "repos": [
     {
       "name": "container-cert-manager",
@@ -28,14 +28,7 @@
         "published_at": "2026-11-27T15:08:38Z"
       },
       "base_image_tag": "fips:1877.22",
-      "pending_update": {
-        "pr_number": 8,
-        "pr_title": "Release v2.5.0",
-        "pr_url": "https://github.com/gardenlinux/container-crossplane/pull/8",
-        "new_version": "2.5.0",
-        "head_sha": "f2f5c8b777bb7fa7364ab16f9d4522f307c8b359",
-        "ci_status": "approval_required"
-      },
+      "pending_update": null,
       "check_upstream": {
         "status": "success",
         "url": "https://github.com/gardenlinux/container-crossplane/actions/runs/46340679151",
@@ -98,16 +91,16 @@
       "full_name": "gardenlinux/container-fluxcd",
       "url": "https://github.com/gardenlinux/container-fluxcd",
       "latest_release": {
-        "version": "v2.10.0",
-        "url": "https://github.com/gardenlinux/container-fluxcd/releases/tag/v2.10.0",
-        "published_at": "2026-11-06T13:52:58Z"
+        "version": "v2.10.1",
+        "url": "https://github.com/gardenlinux/container-fluxcd/releases/tag/v2.10.1",
+        "published_at": "2026-11-30T09:58:21Z"
       },
       "base_image_tag": "fips:1877.22",
       "pending_update": null,
       "check_upstream": {
-        "status": "failure",
-        "url": "https://github.com/gardenlinux/container-fluxcd/actions/runs/46341612537",
-        "run_at": "2026-11-30T02:33:27Z"
+        "status": "success",
+        "url": "https://github.com/gardenlinux/container-fluxcd/actions/runs/46396282473",
+        "run_at": "2026-11-30T10:02:59Z"
       }
     },
     {
@@ -121,10 +114,10 @@
       },
       "base_image_tag": "fips:1877.22",
       "pending_update": {
-        "pr_number": 12,
-        "pr_title": "Release v13.3.2",
-        "pr_url": "https://github.com/gardenlinux/container-grafana/pull/12",
         "new_version": "13.3.2",
+        "create_pr_url": "https://github.com/gardenlinux/container-grafana/compare/main...release/v13.3.2?expand=1",
+        "pr_number": 12,
+        "pr_url": "https://github.com/gardenlinux/container-grafana/pull/12",
         "head_sha": "9f2a9f08b9c02cbc19e7eabe7b0727dded3a5056",
         "ci_status": "approval_required"
       },
@@ -144,7 +137,10 @@
         "published_at": "2026-11-16T14:49:36Z"
       },
       "base_image_tag": "fips:1877.22",
-      "pending_update": null,
+      "pending_update": {
+        "new_version": "3.5-dev10",
+        "create_pr_url": "https://github.com/gardenlinux/container-haproxy/compare/main...release/v3.5-dev10?expand=1"
+      },
       "check_upstream": {
         "status": "success",
         "url": "https://github.com/gardenlinux/container-haproxy/actions/runs/46342403078",
@@ -156,23 +152,16 @@
       "full_name": "gardenlinux/container-opensearch",
       "url": "https://github.com/gardenlinux/container-opensearch",
       "latest_release": {
-        "version": "v3.10.0",
-        "url": "https://github.com/gardenlinux/container-opensearch/releases/tag/v3.10.0",
-        "published_at": "2026-11-20T12:32:18Z"
+        "version": "v3.10.1",
+        "url": "https://github.com/gardenlinux/container-opensearch/releases/tag/v3.10.1",
+        "published_at": "2026-11-30T10:21:34Z"
       },
       "base_image_tag": "fips:1877.22",
-      "pending_update": {
-        "pr_number": 7,
-        "pr_title": "Release v3.10.1",
-        "pr_url": "https://github.com/gardenlinux/container-opensearch/pull/7",
-        "new_version": "3.10.1",
-        "head_sha": "2d72dee4c591e4afddb9a7c677a15513d1775a7a",
-        "ci_status": "approval_required"
-      },
+      "pending_update": null,
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-opensearch/actions/runs/46342690756",
-        "run_at": "2026-11-30T02:44:02Z"
+        "url": "https://github.com/gardenlinux/container-opensearch/actions/runs/46398158432",
+        "run_at": "2026-11-30T10:14:42Z"
       }
     },
     {
