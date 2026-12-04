@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:12:04.683317+00:00",
+  "generated_at": "2026-12-04T18:15:39.801070+00:00",
   "repos": [
     {
       "name": "container-cert-manager",
@@ -23,12 +23,19 @@
       "full_name": "gardenlinux/container-crossplane",
       "url": "https://github.com/gardenlinux/container-crossplane",
       "latest_release": {
-        "version": "v2.5.0",
-        "url": "https://github.com/gardenlinux/container-crossplane/releases/tag/v2.5.0",
-        "published_at": "2026-11-27T15:08:38Z"
+        "version": "v2.4.2",
+        "url": "https://github.com/gardenlinux/container-crossplane/releases/tag/v2.4.2",
+        "published_at": "2026-11-04T08:37:50Z"
       },
       "base_image_tag": "fips:1877.22",
-      "pending_update": null,
+      "pending_update": {
+        "new_version": "2.5.0",
+        "create_pr_url": "https://github.com/gardenlinux/container-crossplane/compare/main...release/v2.5.0?expand=1",
+        "pr_number": 8,
+        "pr_url": "https://github.com/gardenlinux/container-crossplane/pull/8",
+        "head_sha": "f2f5c8b777bb7fa7364ab16f9d4522f307c8b359",
+        "ci_status": "approval_required"
+      },
       "check_upstream": {
         "status": "success",
         "url": "https://github.com/gardenlinux/container-crossplane/actions/runs/47251343097",
