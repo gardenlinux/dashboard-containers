@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:16:48.148416+00:00",
+  "generated_at": "2026-12-07T18:16:13.491009+00:00",
   "repos": [
     {
       "name": "container-cert-manager",
@@ -8,14 +8,14 @@
       "latest_release": {
         "version": "v1.21.3",
         "url": "https://github.com/gardenlinux/container-cert-manager/releases/tag/v1.21.3",
-        "published_at": "2026-11-06T11:43:39Z"
+        "published_at": "2026-12-07T14:32:28Z"
       },
       "base_image_tag": "fips:1877.22",
       "pending_update": null,
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-cert-manager/actions/runs/47733153289",
-        "run_at": "2026-12-07T02:04:54Z"
+        "url": "https://github.com/gardenlinux/container-cert-manager/actions/runs/47838796683",
+        "run_at": "2026-12-07T14:10:51Z"
       }
     },
     {
@@ -23,19 +23,12 @@
       "full_name": "gardenlinux/container-crossplane",
       "url": "https://github.com/gardenlinux/container-crossplane",
       "latest_release": {
-        "version": "v2.4.2",
-        "url": "https://github.com/gardenlinux/container-crossplane/releases/tag/v2.4.2",
-        "published_at": "2026-11-04T08:37:50Z"
+        "version": "v2.5.0",
+        "url": "https://github.com/gardenlinux/container-crossplane/releases/tag/v2.5.0",
+        "published_at": "2026-12-07T16:05:33Z"
       },
       "base_image_tag": "fips:1877.22",
-      "pending_update": {
-        "new_version": "2.5.0",
-        "create_pr_url": "https://github.com/gardenlinux/container-crossplane/compare/main...release/v2.5.0?expand=1",
-        "pr_number": 8,
-        "pr_url": "https://github.com/gardenlinux/container-crossplane/pull/8",
-        "head_sha": "f2f5c8b777bb7fa7364ab16f9d4522f307c8b359",
-        "ci_status": "approval_required"
-      },
+      "pending_update": null,
       "check_upstream": {
         "status": "success",
         "url": "https://github.com/gardenlinux/container-crossplane/actions/runs/47735323983",
@@ -47,16 +40,23 @@
       "full_name": "gardenlinux/container-crossplane-provider-aws",
       "url": "https://github.com/gardenlinux/container-crossplane-provider-aws",
       "latest_release": {
-        "version": "v0.60.0",
-        "url": "https://github.com/gardenlinux/container-crossplane-provider-aws/releases/tag/v0.60.0",
-        "published_at": "2026-11-06T13:53:34Z"
+        "version": "v0.59.0",
+        "url": "https://github.com/gardenlinux/container-crossplane-provider-aws/releases/tag/v0.59.0",
+        "published_at": "2026-11-04T08:40:24Z"
       },
       "base_image_tag": "fips:1877.22",
-      "pending_update": null,
+      "pending_update": {
+        "new_version": "0.60.0",
+        "create_pr_url": "https://github.com/gardenlinux/container-crossplane-provider-aws/compare/main...release/v0.60.0?expand=1",
+        "pr_number": 12,
+        "pr_url": "https://github.com/gardenlinux/container-crossplane-provider-aws/pull/12",
+        "head_sha": "969621d85d9c24e436cbbb2089cab17010b5af03",
+        "ci_status": "success"
+      },
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-crossplane-provider-aws/actions/runs/47734950125",
-        "run_at": "2026-12-07T02:20:37Z"
+        "url": "https://github.com/gardenlinux/container-crossplane-provider-aws/actions/runs/47868747267",
+        "run_at": "2026-12-07T16:37:27Z"
       }
     },
     {
@@ -161,7 +161,7 @@
       "latest_release": {
         "version": "v3.10.1",
         "url": "https://github.com/gardenlinux/container-opensearch/releases/tag/v3.10.1",
-        "published_at": "2026-11-30T10:21:34Z"
+        "published_at": "2026-12-07T16:54:00Z"
       },
       "base_image_tag": "fips:1877.22",
       "pending_update": null,
