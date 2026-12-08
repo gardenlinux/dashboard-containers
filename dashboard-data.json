@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:11:55.952881+00:00",
+  "generated_at": "2026-12-08T18:16:35.417424+00:00",
   "repos": [
     {
       "name": "container-cert-manager",
@@ -40,19 +40,12 @@
       "full_name": "gardenlinux/container-crossplane-provider-aws",
       "url": "https://github.com/gardenlinux/container-crossplane-provider-aws",
       "latest_release": {
-        "version": "v0.59.0",
-        "url": "https://github.com/gardenlinux/container-crossplane-provider-aws/releases/tag/v0.59.0",
-        "published_at": "2026-11-04T08:40:24Z"
+        "version": "v0.60.0",
+        "url": "https://github.com/gardenlinux/container-crossplane-provider-aws/releases/tag/v0.60.0",
+        "published_at": "2026-12-08T08:26:34Z"
       },
       "base_image_tag": "fips:1877.22",
-      "pending_update": {
-        "new_version": "0.60.0",
-        "create_pr_url": "https://github.com/gardenlinux/container-crossplane-provider-aws/compare/main...release/v0.60.0?expand=1",
-        "pr_number": 12,
-        "pr_url": "https://github.com/gardenlinux/container-crossplane-provider-aws/pull/12",
-        "head_sha": "969621d85d9c24e436cbbb2089cab17010b5af03",
-        "ci_status": "success"
-      },
+      "pending_update": null,
       "check_upstream": {
         "status": "success",
         "url": "https://github.com/gardenlinux/container-crossplane-provider-aws/actions/runs/47969881010",
@@ -81,16 +74,19 @@
       "full_name": "gardenlinux/container-envoy",
       "url": "https://github.com/gardenlinux/container-envoy",
       "latest_release": {
-        "version": "v1.40.2",
-        "url": "https://github.com/gardenlinux/container-envoy/releases/tag/v1.40.2",
-        "published_at": "2026-11-06T14:33:02Z"
+        "version": "v1.40.1",
+        "url": "https://github.com/gardenlinux/container-envoy/releases/tag/v1.40.1",
+        "published_at": "2026-11-04T10:46:17Z"
       },
       "base_image_tag": "fips:1877.22",
-      "pending_update": null,
+      "pending_update": {
+        "new_version": "1.40.2",
+        "create_pr_url": "https://github.com/gardenlinux/container-envoy/compare/main...release/v1.40.2?expand=1"
+      },
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-envoy/actions/runs/47971119083",
-        "run_at": "2026-12-08T02:28:41Z"
+        "url": "https://github.com/gardenlinux/container-envoy/actions/runs/48026771725",
+        "run_at": "2026-12-08T09:11:00Z"
       }
     },
     {
