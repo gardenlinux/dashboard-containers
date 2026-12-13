@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:16:43.031534+00:00",
+  "generated_at": "2026-12-13T06:13:08.469824+00:00",
   "repos": [
     {
       "name": "container-cert-manager",
@@ -14,8 +14,8 @@
       "pending_update": null,
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-cert-manager/actions/runs/48916971920",
-        "run_at": "2026-12-12T02:05:13Z"
+        "url": "https://github.com/gardenlinux/container-cert-manager/actions/runs/49054570397",
+        "run_at": "2026-12-13T02:06:13Z"
       }
     },
     {
@@ -31,8 +31,8 @@
       "pending_update": null,
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-crossplane/actions/runs/48919144999",
-        "run_at": "2026-12-12T02:26:07Z"
+        "url": "https://github.com/gardenlinux/container-crossplane/actions/runs/49056422307",
+        "run_at": "2026-12-13T02:27:22Z"
       }
     },
     {
@@ -48,8 +48,8 @@
       "pending_update": null,
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-crossplane-provider-aws/actions/runs/48918715966",
-        "run_at": "2026-12-12T02:21:56Z"
+        "url": "https://github.com/gardenlinux/container-crossplane-provider-aws/actions/runs/49056069822",
+        "run_at": "2026-12-13T02:23:19Z"
       }
     },
     {
@@ -65,8 +65,8 @@
       "pending_update": null,
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-crossplane-provider-btp/actions/runs/48918854498",
-        "run_at": "2026-12-12T02:23:17Z"
+        "url": "https://github.com/gardenlinux/container-crossplane-provider-btp/actions/runs/49056181150",
+        "run_at": "2026-12-13T02:24:38Z"
       }
     },
     {
@@ -84,9 +84,9 @@
         "create_pr_url": "https://github.com/gardenlinux/container-envoy/compare/main...release/v1.40.2?expand=1"
       },
       "check_upstream": {
-        "status": "success",
-        "url": "https://github.com/gardenlinux/container-envoy/actions/runs/48919807011",
-        "run_at": "2026-12-12T02:32:35Z"
+        "status": "failure",
+        "url": "https://github.com/gardenlinux/container-envoy/actions/runs/49056965472",
+        "run_at": "2026-12-13T02:33:31Z"
       }
     },
     {
@@ -105,8 +105,8 @@
       },
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-fluxcd/actions/runs/48920112611",
-        "run_at": "2026-12-12T02:35:37Z"
+        "url": "https://github.com/gardenlinux/container-fluxcd/actions/runs/49057220341",
+        "run_at": "2026-12-13T02:36:26Z"
       }
     },
     {
@@ -129,8 +129,8 @@
       },
       "check_upstream": {
         "status": "failure",
-        "url": "https://github.com/gardenlinux/container-grafana/actions/runs/48920589407",
-        "run_at": "2026-12-12T02:40:25Z"
+        "url": "https://github.com/gardenlinux/container-grafana/actions/runs/49057578611",
+        "run_at": "2026-12-13T02:40:39Z"
       }
     },
     {
@@ -149,8 +149,8 @@
       },
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-haproxy/actions/runs/48920869515",
-        "run_at": "2026-12-12T02:43:12Z"
+        "url": "https://github.com/gardenlinux/container-haproxy/actions/runs/49057913500",
+        "run_at": "2026-12-13T02:44:37Z"
       }
     },
     {
@@ -166,8 +166,8 @@
       "pending_update": null,
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-opensearch/actions/runs/48921239359",
-        "run_at": "2026-12-12T02:46:55Z"
+        "url": "https://github.com/gardenlinux/container-opensearch/actions/runs/49058168006",
+        "run_at": "2026-12-13T02:47:28Z"
       }
     },
     {
@@ -186,8 +186,8 @@
       },
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-prometheus/actions/runs/48921619972",
-        "run_at": "2026-12-12T02:50:47Z"
+        "url": "https://github.com/gardenlinux/container-prometheus/actions/runs/49058478102",
+        "run_at": "2026-12-13T02:51:05Z"
       }
     }
   ]
