@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:14:04.425508+00:00",
+  "generated_at": "2026-12-15T18:18:14.658588+00:00",
   "repos": [
     {
       "name": "container-cert-manager",
@@ -8,14 +8,14 @@
       "latest_release": {
         "version": "v1.21.3",
         "url": "https://github.com/gardenlinux/container-cert-manager/releases/tag/v1.21.3",
-        "published_at": "2026-12-07T14:32:28Z"
+        "published_at": "2026-12-15T16:19:18Z"
       },
       "base_image_tag": "fips:1877.22",
       "pending_update": null,
       "check_upstream": {
-        "status": "success",
-        "url": "https://github.com/gardenlinux/container-cert-manager/actions/runs/49443884630",
-        "run_at": "2026-12-15T02:06:00Z"
+        "status": "failure",
+        "url": "https://github.com/gardenlinux/container-cert-manager/actions/runs/49560503116",
+        "run_at": "2026-12-15T14:15:19Z"
       }
     },
     {
