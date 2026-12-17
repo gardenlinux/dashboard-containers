@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:10:45.226115+00:00",
+  "generated_at": "2026-12-17T18:12:30.110384+00:00",
   "repos": [
     {
       "name": "container-cert-manager",
@@ -177,7 +177,7 @@
       "latest_release": {
         "version": "v3.16.0",
         "url": "https://github.com/gardenlinux/container-prometheus/releases/tag/v3.16.0",
-        "published_at": "2026-11-16T10:50:26Z"
+        "published_at": "2026-12-17T15:08:26Z"
       },
       "base_image_tag": "fips:1877.22",
       "pending_update": {
@@ -186,8 +186,8 @@
       },
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-prometheus/actions/runs/49962350203",
-        "run_at": "2026-12-17T02:48:29Z"
+        "url": "https://github.com/gardenlinux/container-prometheus/actions/runs/50008713328",
+        "run_at": "2026-12-17T08:18:20Z"
       }
     }
   ]
