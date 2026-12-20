@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:12:06.504254+00:00",
+  "generated_at": "2026-12-20T06:09:34.077328+00:00",
   "repos": [
     {
       "name": "container-cert-manager",
@@ -17,8 +17,8 @@
       },
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-cert-manager/actions/runs/50429153405",
-        "run_at": "2026-12-19T02:03:22Z"
+        "url": "https://github.com/gardenlinux/container-cert-manager/actions/runs/50568263660",
+        "run_at": "2026-12-20T02:04:09Z"
       }
     },
     {
@@ -34,8 +34,8 @@
       "pending_update": null,
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-crossplane/actions/runs/50430830195",
-        "run_at": "2026-12-19T02:19:03Z"
+        "url": "https://github.com/gardenlinux/container-crossplane/actions/runs/50569731613",
+        "run_at": "2026-12-20T02:19:49Z"
       }
     },
     {
@@ -51,8 +51,8 @@
       "pending_update": null,
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-crossplane-provider-aws/actions/runs/50430392171",
-        "run_at": "2026-12-19T02:14:59Z"
+        "url": "https://github.com/gardenlinux/container-crossplane-provider-aws/actions/runs/50569343018",
+        "run_at": "2026-12-20T02:15:33Z"
       }
     },
     {
@@ -68,8 +68,8 @@
       "pending_update": null,
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-crossplane-provider-btp/actions/runs/50430612693",
-        "run_at": "2026-12-19T02:16:59Z"
+        "url": "https://github.com/gardenlinux/container-crossplane-provider-btp/actions/runs/50569518006",
+        "run_at": "2026-12-20T02:17:26Z"
       }
     },
     {
@@ -88,8 +88,8 @@
       },
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-envoy/actions/runs/50431499100",
-        "run_at": "2026-12-19T02:25:26Z"
+        "url": "https://github.com/gardenlinux/container-envoy/actions/runs/50570220657",
+        "run_at": "2026-12-20T02:25:02Z"
       }
     },
     {
@@ -108,8 +108,8 @@
       },
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-fluxcd/actions/runs/50431837374",
-        "run_at": "2026-12-19T02:28:46Z"
+        "url": "https://github.com/gardenlinux/container-fluxcd/actions/runs/50570557064",
+        "run_at": "2026-12-20T02:28:52Z"
       }
     },
     {
@@ -132,8 +132,8 @@
       },
       "check_upstream": {
         "status": "failure",
-        "url": "https://github.com/gardenlinux/container-grafana/actions/runs/50432407081",
-        "run_at": "2026-12-19T02:34:18Z"
+        "url": "https://github.com/gardenlinux/container-grafana/actions/runs/50571040912",
+        "run_at": "2026-12-20T02:34:16Z"
       }
     },
     {
@@ -152,8 +152,8 @@
       },
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-haproxy/actions/runs/50432814715",
-        "run_at": "2026-12-19T02:38:22Z"
+        "url": "https://github.com/gardenlinux/container-haproxy/actions/runs/50571353869",
+        "run_at": "2026-12-20T02:37:51Z"
       }
     },
     {
@@ -169,8 +169,8 @@
       "pending_update": null,
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-opensearch/actions/runs/50433324760",
-        "run_at": "2026-12-19T02:43:29Z"
+        "url": "https://github.com/gardenlinux/container-opensearch/actions/runs/50571828569",
+        "run_at": "2026-12-20T02:43:27Z"
       }
     },
     {
@@ -189,8 +189,8 @@
       },
       "check_upstream": {
         "status": "success",
-        "url": "https://github.com/gardenlinux/container-prometheus/actions/runs/50433828669",
-        "run_at": "2026-12-19T02:48:33Z"
+        "url": "https://github.com/gardenlinux/container-prometheus/actions/runs/50572275063",
+        "run_at": "2026-12-20T02:48:40Z"
       }
     }
   ]
