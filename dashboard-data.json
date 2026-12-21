@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:14:33.892827+00:00",
+  "generated_at": "2026-12-21T18:13:39.639281+00:00",
   "repos": [
     {
       "name": "container-cert-manager",
@@ -117,23 +117,16 @@
       "full_name": "gardenlinux/container-grafana",
       "url": "https://github.com/gardenlinux/container-grafana",
       "latest_release": {
-        "version": "v13.3.1",
-        "url": "https://github.com/gardenlinux/container-grafana/releases/tag/v13.3.1",
-        "published_at": "2026-11-12T12:47:29Z"
+        "version": "v13.4.0",
+        "url": "https://github.com/gardenlinux/container-grafana/releases/tag/v13.4.0",
+        "published_at": "2026-12-21T16:07:11Z"
       },
       "base_image_tag": "fips:1877.22",
-      "pending_update": {
-        "new_version": "13.3.2",
-        "create_pr_url": "https://github.com/gardenlinux/container-grafana/compare/main...release/v13.3.2?expand=1",
-        "pr_number": 12,
-        "pr_url": "https://github.com/gardenlinux/container-grafana/pull/12",
-        "head_sha": "9f2a9f08b9c02cbc19e7eabe7b0727dded3a5056",
-        "ci_status": "approval_required"
-      },
+      "pending_update": null,
       "check_upstream": {
         "status": "failure",
-        "url": "https://github.com/gardenlinux/container-grafana/actions/runs/50715301875",
-        "run_at": "2026-12-21T02:35:18Z"
+        "url": "https://github.com/gardenlinux/container-grafana/actions/runs/50782774489",
+        "run_at": "2026-12-21T10:42:02Z"
       }
     },
     {
